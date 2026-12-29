@@ -1,0 +1,46 @@
+# The Ghost of US: Bitcoin Timestamp Proof Record
+
+**Private archive. Not released.**
+
+**Author:** Joshua Endsley Klein (ORCID 0009-0005-3361-6930)
+
+## What it is
+
+This archive is the proof record for The Ghost of US (Reader's Edition, pre-release proof of November 20, 2026). It holds the SHA-256 hash list of the stamped book files and their Bitcoin OpenTimestamps proofs. No book text is included, because the book is sold commercially.
+
+## How to read it
+
+`SHA256SUMS.txt` lists the SHA-256 of each stamped book file. `PROOFS.md` lists each proof file and its Bitcoin block.
+
+## Contents
+
+- `LICENSE.md`
+- `SHA256SUMS.txt`
+- `proofs/PROOFS.md`
+- `proofs/SHA256SUMS.txt.ots.base64`
+- `proofs/The_Ghost_of_US_Readers_Edition_extracted_text.txt.ots.base64`
+- `proofs/The_Ghost_of_US_Readers_Edition_pre-release_proof_2026-11-20.pdf.ots.base64`
+- `proofs/ghost_of_us_contrast_analysis.md.ots.base64`
+
+## License
+
+This repository holds only hashes and proofs. The Ghost of US book is all rights reserved by Joshua Endsley Klein and is sold commercially. Nothing here grants rights in the book text. See `LICENSE.md`.
+
+Inquiries: my.name.is.tru3@gmail.com
+
+## Proof
+
+SHA-256 of the stamped files, with the Bitcoin blocks that confirm each stamp:
+
+| Stamped file | SHA-256 | Bitcoin blocks |
+| --- | --- | --- |
+| `SHA256SUMS.txt` | `d6ce7d79fe6b442b0c09bd5da83617f122d23d754119f41c2f5b3dceefd09ff4` | 982122, 982123, 982146 |
+| `The_Ghost_of_US_Readers_Edition_extracted_text.txt` | `ee5ddf90f48123ee17e39d21590bd5e1c59f62a5e119b772064582c89573b17e` | 982103, 982104, 982146 |
+| `The_Ghost_of_US_Readers_Edition_pre-release_proof_2026-11-20.pdf` | `6fe1b8f6254626b0fd3b31e254d000454ffe8219e9b12af389be6afdc3636fe9` | 982103, 982104, 982146 |
+| `ghost_of_us_contrast_analysis.md` | `2de26e2178857d951735e9de08540b46406683246222b00349c68f80d3a0e54f` | 982103, 982104, 982146 |
+
+The Bitcoin OpenTimestamps proof files (`.ots`) are in `proofs/` as Base64 text copies. `proofs/PROOFS.md` explains how to restore and verify them.
+
+## Zenodo
+
+Zenodo DOI: added on release
