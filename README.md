@@ -16,6 +16,8 @@ This archive is the proof record for The Ghost of US (Reader's Edition, pre-rele
 
 - `LICENSE.md`
 - `SHA256SUMS.txt`
+- `SHA256SUMS_CURRENT_RELEASE_2026-12-30.txt`
+- `SOURCE_LEDGER_2026-12-30.md`
 - `proofs/PROOFS.md`
 - `proofs/SHA256SUMS.txt.ots.base64`
 - `proofs/The_Ghost_of_US_Readers_Edition_extracted_text.txt.ots.base64`
@@ -53,7 +55,7 @@ This is an additional proof-only record. The November 20, 2026 proofs above rema
 
 SHA-256 of the decoded `.ots` proof: `c55025a5264712dec2c463bde7c62a811650e362b75ad89b9ae63f361aab1cac`.
 
-## Current Reader's Edition EPUB after byline change — December 30, 2026
+## Previous Reader's Edition EPUB after byline change — December 30, 2026
 
 Author: **10.5.11 (Tenfiveeleven)**. Subtitle: **We Come Apart: Secondary Worlds, Unbundling, and the American Counter-Myth**.
 
@@ -64,6 +66,21 @@ This is an additional proof-only record. Earlier proofs remain preserved. No boo
 | `The_Ghost_of_US_Readers_Edition.epub` | `3252361c4cc01dcff3b72246ab8cfab5d169755229bac8e942e81b70f1fce0c6` | `proofs/The_Ghost_of_US_Readers_Edition.epub.ots.base64` | Pending Bitcoin confirmation (fresh stamp Dec 30, 2026 10:09 AM ET) |
 
 SHA-256 of the decoded `.ots` proof: `001a898d44c770a91f6a650e7acd4e67c860334d9ab895ca589d88cd2c91c26c`.
+
+
+## Current Reader's Edition EPUB after final audit pass — December 30, 2026
+
+Author: **10.5.11 (Tenfiveeleven)**. Subtitle: **We Come Apart: Secondary Worlds, Unbundling, and the American Counter-Myth**.
+
+This is an additional proof-only record of the final release EPUB after the citation corrections (Kerouac, Sturgis as an attributed source conflict, Gandhi/Champaran, Jacquard). Earlier proofs, including the November 20, 2026 proofs above, remain preserved. No book text is included.
+
+| Stamped file | SHA-256 | Proof file | Bitcoin blocks |
+| --- | --- | --- | --- |
+| `The_Ghost_of_US_Readers_Edition.epub` | `03545d474711e9bc986373f276988dd3c93f9eb45467ecf99e595af039aff5ce` | `proofs/The_Ghost_of_US_Readers_Edition.epub.2026-12-30_final_audit.ots.base64` | Pending Bitcoin confirmation (fresh stamp Dec 30, 2026, final audit pass) |
+| `The_Record_Public_Copy.epub` | `e297542e0481281e707c0af4e8eedabfdea5df922fd1f9b1b0b36c5bf2ff5a16` | listed in `SHA256SUMS_CURRENT_RELEASE_2026-12-30.txt` | Pending Bitcoin confirmation (fresh stamp Dec 30, 2026, final audit pass) |
+| `SHA256SUMS_CURRENT_RELEASE_2026-12-30.txt` | `fac0b87884a318ed6fe79da8036320b501e22b6f456a15f93350e171a7031542` | `proofs/SHA256SUMS_CURRENT_RELEASE_2026-12-30.txt.ots.base64` | Pending Bitcoin confirmation (fresh stamp Dec 30, 2026, final audit pass) |
+
+SHA-256 of the decoded final-audit EPUB `.ots` proof: `120ac52022780f8f4b30cda8ef1600b380166f5da65ed7b56d35dd8c2016f804`.
 
 ## Zenodo
 
