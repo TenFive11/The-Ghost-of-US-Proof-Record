@@ -22,3 +22,15 @@ The original `.ots` files are also kept with this work's Zenodo deposit files.
 | `proofs/The_Ghost_of_US_Readers_Edition_extracted_text.txt.ots.base64` | `02954d71b69bd39fc1de9505ff9a643e0b5b3892c6283c263ba551a186dc0c7c` |
 | `proofs/The_Ghost_of_US_Readers_Edition_pre-release_proof_2026-11-20.pdf.ots.base64` | `ec657fc1c7dc28f55a1517c97f1e4b0b862b933c99809c260fd66db4d0d3df2a` |
 | `proofs/ghost_of_us_contrast_analysis.md.ots.base64` | `dee624d05922bf70c5fdfc52b4b16a32faaf74cec577aceb8d708796d26257fe` |
+
+## Current Reader's Edition EPUB — December 30, 2026
+
+Subtitle: **We Come Apart: Secondary Worlds, Unbundling, and the American Counter-Myth**.
+
+This is an additional proof-only record. The November 20, 2026 proofs above remain unchanged. No book text is included.
+
+| Stamped file | SHA-256 | Proof file | Bitcoin blocks |
+| --- | --- | --- | --- |
+| `The_Ghost_of_US_Readers_Edition.epub` | `810bc9fe5beeced6bc482b60409a8a97195bdd0e9a779c889bd6305f8de926cf` | `proofs/The_Ghost_of_US_Readers_Edition.epub.ots.base64` | Pending Bitcoin confirmation (fresh stamp Dec 30, 2026 9:57 AM ET) |
+
+SHA-256 of the decoded `.ots` proof: `c55025a5264712dec2c463bde7c62a811650e362b75ad89b9ae63f361aab1cac`.

@@ -41,6 +41,18 @@ SHA-256 of the stamped files, with the Bitcoin blocks that confirm each stamp:
 
 The Bitcoin OpenTimestamps proof files (`.ots`) are in `proofs/` as Base64 text copies. `proofs/PROOFS.md` explains how to restore and verify them.
 
+## Current Reader's Edition EPUB — December 30, 2026
+
+Subtitle: **We Come Apart: Secondary Worlds, Unbundling, and the American Counter-Myth**.
+
+This is an additional proof-only record. The November 20, 2026 proofs above remain unchanged. No book text is included.
+
+| Stamped file | SHA-256 | Proof file | Bitcoin blocks |
+| --- | --- | --- | --- |
+| `The_Ghost_of_US_Readers_Edition.epub` | `810bc9fe5beeced6bc482b60409a8a97195bdd0e9a779c889bd6305f8de926cf` | `proofs/The_Ghost_of_US_Readers_Edition.epub.ots.base64` | Pending Bitcoin confirmation (fresh stamp Dec 30, 2026 9:57 AM ET) |
+
+SHA-256 of the decoded `.ots` proof: `c55025a5264712dec2c463bde7c62a811650e362b75ad89b9ae63f361aab1cac`.
+
 ## Zenodo
 
 Zenodo DOI: added on release
