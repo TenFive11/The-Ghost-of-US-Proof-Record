@@ -41,7 +41,7 @@ SHA-256 of the stamped files, with the Bitcoin blocks that confirm each stamp:
 
 The Bitcoin OpenTimestamps proof files (`.ots`) are in `proofs/` as Base64 text copies. `proofs/PROOFS.md` explains how to restore and verify them.
 
-## Current Reader's Edition EPUB — December 30, 2026
+## Previous Reader's Edition EPUB after subtitle change — December 30, 2026
 
 Subtitle: **We Come Apart: Secondary Worlds, Unbundling, and the American Counter-Myth**.
 
@@ -49,9 +49,21 @@ This is an additional proof-only record. The November 20, 2026 proofs above rema
 
 | Stamped file | SHA-256 | Proof file | Bitcoin blocks |
 | --- | --- | --- | --- |
-| `The_Ghost_of_US_Readers_Edition.epub` | `810bc9fe5beeced6bc482b60409a8a97195bdd0e9a779c889bd6305f8de926cf` | `proofs/The_Ghost_of_US_Readers_Edition.epub.ots.base64` | Pending Bitcoin confirmation (fresh stamp Dec 30, 2026 9:57 AM ET) |
+| `The_Ghost_of_US_Readers_Edition.epub` | `810bc9fe5beeced6bc482b60409a8a97195bdd0e9a779c889bd6305f8de926cf` | `proofs/The_Ghost_of_US_Readers_Edition.epub.2026-12-30_subtitle.ots.base64` | Pending Bitcoin confirmation (fresh stamp Dec 30, 2026 9:57 AM ET) |
 
 SHA-256 of the decoded `.ots` proof: `c55025a5264712dec2c463bde7c62a811650e362b75ad89b9ae63f361aab1cac`.
+
+## Current Reader's Edition EPUB after byline change — December 30, 2026
+
+Author: **10.5.11 (Tenfiveeleven)**. Subtitle: **We Come Apart: Secondary Worlds, Unbundling, and the American Counter-Myth**.
+
+This is an additional proof-only record. Earlier proofs remain preserved. No book text is included.
+
+| Stamped file | SHA-256 | Proof file | Bitcoin blocks |
+| --- | --- | --- | --- |
+| `The_Ghost_of_US_Readers_Edition.epub` | `3252361c4cc01dcff3b72246ab8cfab5d169755229bac8e942e81b70f1fce0c6` | `proofs/The_Ghost_of_US_Readers_Edition.epub.ots.base64` | Pending Bitcoin confirmation (fresh stamp Dec 30, 2026 10:09 AM ET) |
+
+SHA-256 of the decoded `.ots` proof: `001a898d44c770a91f6a650e7acd4e67c860334d9ab895ca589d88cd2c91c26c`.
 
 ## Zenodo
 
