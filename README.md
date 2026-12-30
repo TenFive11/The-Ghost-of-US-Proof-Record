@@ -1,7 +1,5 @@
 # The Ghost of US: Bitcoin Timestamp Proof Record
 
-**Private archive. Not released.**
-
 **Author:** Joshua Endsley Klein (ORCID 0009-0005-3361-6930)
 
 ## What it is
@@ -26,9 +24,12 @@ This archive is the proof record for The Ghost of US (Reader's Edition, pre-rele
 
 ## License
 
-This repository holds only hashes and proofs. The Ghost of US book is all rights reserved by Joshua Endsley Klein and is sold commercially. Nothing here grants rights in the book text. See `LICENSE.md`.
+**Research / Proof-Only Public Release (No Commercial License).**
 
-Inquiries: my.name.is.tru3@gmail.com
+This repository contains only SHA-256 checksums, provenance records, and Bitcoin OpenTimestamps proofs for *The Ghost of US*. **No book text is included.** *The Ghost of US* is All Rights Reserved by Joshua Endsley Klein. See `LICENSE.md`.
+
+- **Contact:** `joshua.endsley.klein@gmail.com`
+- **Author & Publications:** Joshua Endsley Klein — [joshuaendsleyklein.substack.com](https://joshuaendsleyklein.substack.com) | ORCID [0009-0005-3361-6930](https://orcid.org/0009-0005-3361-6930)
 
 ## Proof
 
@@ -66,7 +67,6 @@ This is an additional proof-only record. Earlier proofs remain preserved. No boo
 | `The_Ghost_of_US_Readers_Edition.epub` | `3252361c4cc01dcff3b72246ab8cfab5d169755229bac8e942e81b70f1fce0c6` | `proofs/The_Ghost_of_US_Readers_Edition.epub.ots.base64` | Pending Bitcoin confirmation (fresh stamp Dec 30, 2026 10:09 AM ET) |
 
 SHA-256 of the decoded `.ots` proof: `001a898d44c770a91f6a650e7acd4e67c860334d9ab895ca589d88cd2c91c26c`.
-
 
 ## Previous Reader's Edition EPUB after final audit pass — December 30, 2026
 

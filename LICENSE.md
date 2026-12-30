@@ -1,11 +1,13 @@
-# RIGHTS NOTICE: The Ghost of US proof record
+# RIGHTS NOTICE: The Ghost of US Proof Record
 
-**Author and copyright holder:** Joshua Endsley Klein (ORCID `0009-0005-3361-6930`)
+**Author and Copyright Holder:** Joshua Endsley Klein (ORCID `0009-0005-3361-6930`)
 
-This repository holds only the SHA-256 hash list and the Bitcoin OpenTimestamps proofs for The Ghost of US. No book text is included.
+This repository is a **Research / Proof-Only** public archive holding only the SHA-256 hash lists, source ledger, and Bitcoin OpenTimestamps proofs for *The Ghost of US*. **No book text is included.**
 
-The Ghost of US book itself is all rights reserved by Joshua Endsley Klein. It is sold commercially. Nothing in this repository grants any rights in the book text.
+*The Ghost of US* book itself is **All Rights Reserved** by Joshua Endsley Klein and is sold commercially. Nothing in this repository grants any rights in the book text, and no commercial license is offered through this repository.
 
-The hash list and proof files may be used to verify the timestamps.
+The hash lists and proof files may be used freely to verify timestamps and provenance.
 
-Inquiries: my.name.is.tru3@gmail.com
+- **Inquiries:** `joshua.endsley.klein@gmail.com`
+- **Publications:** [joshuaendsleyklein.substack.com](https://joshuaendsleyklein.substack.com)
+- **ORCID:** [0009-0005-3361-6930](https://orcid.org/0009-0005-3361-6930)
