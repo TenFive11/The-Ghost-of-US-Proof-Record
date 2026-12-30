@@ -47,7 +47,7 @@ This is an additional proof-only record. Earlier proofs remain preserved. No boo
 
 SHA-256 of the decoded `.ots` proof: `001a898d44c770a91f6a650e7acd4e67c860334d9ab895ca589d88cd2c91c26c`.
 
-## Current Reader's Edition EPUB after final audit pass — December 30, 2026
+## Previous Reader's Edition EPUB after final audit pass — December 30, 2026
 
 Author: **10.5.11 (Tenfiveeleven)**. Subtitle: **We Come Apart: Secondary Worlds, Unbundling, and the American Counter-Myth**.
 
@@ -56,7 +56,19 @@ This is an additional proof-only record of the final release EPUB after the cita
 | Stamped file | SHA-256 | Proof file | Bitcoin blocks |
 | --- | --- | --- | --- |
 | `The_Ghost_of_US_Readers_Edition.epub` | `03545d474711e9bc986373f276988dd3c93f9eb45467ecf99e595af039aff5ce` | `proofs/The_Ghost_of_US_Readers_Edition.epub.2026-12-30_final_audit.ots.base64` | Pending Bitcoin confirmation (fresh stamp Dec 30, 2026, final audit pass) |
-| `The_Record_Public_Copy.epub` | `e297542e0481281e707c0af4e8eedabfdea5df922fd1f9b1b0b36c5bf2ff5a16` | listed in `SHA256SUMS_CURRENT_RELEASE_2026-12-30.txt` | Pending Bitcoin confirmation (fresh stamp Dec 30, 2026, final audit pass) |
-| `SHA256SUMS_CURRENT_RELEASE_2026-12-30.txt` | `fac0b87884a318ed6fe79da8036320b501e22b6f456a15f93350e171a7031542` | `proofs/SHA256SUMS_CURRENT_RELEASE_2026-12-30.txt.ots.base64` | Pending Bitcoin confirmation (fresh stamp Dec 30, 2026, final audit pass) |
+| `The_Record_Public_Copy.epub` | `e297542e0481281e707c0af4e8eedabfdea5df922fd1f9b1b0b36c5bf2ff5a16` | listed in `SHA256SUMS_2026-12-30_before_title_byline.txt` | Pending Bitcoin confirmation (fresh stamp Dec 30, 2026, final audit pass) |
+| `SHA256SUMS_2026-12-30_before_title_byline.txt` | `fac0b87884a318ed6fe79da8036320b501e22b6f456a15f93350e171a7031542` | `proofs/SHA256SUMS_2026-12-30_before_title_byline.txt.ots.base64` | Pending Bitcoin confirmation (fresh stamp Dec 30, 2026, final audit pass) |
 
 SHA-256 of the decoded final-audit EPUB `.ots` proof: `120ac52022780f8f4b30cda8ef1600b380166f5da65ed7b56d35dd8c2016f804`.
+
+## Final Reader's Edition EPUB — December 30, 2026
+
+The printed title page and the EPUB metadata now both credit **10.5.11 (Tenfiveeleven)**. Earlier proofs remain preserved. This final EPUB's proof is `proofs/The_Ghost_of_US_Readers_Edition.epub.2026-12-30_final.ots.base64`. No book text is included.
+
+| Stamped file | SHA-256 |
+| --- | --- |
+| `The_Ghost_of_US_Readers_Edition.epub` | `bb7e257d99335983d2109d1620b5dcefb848ad6f123f21754e7f27eb079743a8` |
+| `The_Record_Public_Copy.epub` | `e297542e0481281e707c0af4e8eedabfdea5df922fd1f9b1b0b36c5bf2ff5a16` |
+| `SHA256SUMS_CURRENT_RELEASE_2026-12-30.txt` | `18f07900b1c18cff79417f031ed0e6b0a2bdc751134aa0ee9038c9d36b2b87e3` |
+
+Fresh proofs are pending Bitcoin confirmation.
