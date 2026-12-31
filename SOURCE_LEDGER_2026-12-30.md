@@ -2,7 +2,7 @@
 
 **Date:** December 30, 2026 (America/New_York / EST)
 **Works Covered:**
-- *The Ghost of US* (Reader's Edition EPUB — Author: `10.5.11 (Tenfiveeleven)`; Subtitle: `We Come Apart: Secondary Worlds, Unbundling, and the American Counter-Myth`)
+- *The Ghost of US* (Reader's Edition EPUB — Subtitle: `We Come Apart: Secondary Worlds, Unbundling, and the American Counter-Myth`)
 - *The Ghost of US: The Record (Public Copy, 2026-12-28)* (EPUB, Markdown, PDF — Zenodo Record 12)
 - *The Ghost of US (Reader's Edition): Bitcoin Timestamp Proof Record* (Proof-only — Zenodo Record 13; no book text included)
 
@@ -61,6 +61,6 @@
 ## 5. Pre-Publish Link & Copy Verification Notes
 
 - All 10 previously flagged dead reference URLs (F1–F10) are replaced with verified HTTP-200 live URLs, DOIs, or `web.archive.org` snapshots (including Seidel 1981 `10.2307/461912`).
-- Private Patreon link removed from release copy; zero Threadless, `tripledogdare-llc.com`, or `twitter.com/tenfiveeleven` links in any staged release file.
+- Private Patreon link removed from release copy; zero Threadless, `tripledogdare-llc.com`, or social media account links in any staged release file.
 - *The Record* EPUB copyright page correctly titles the work `The Ghost of US: The Record` / `Public Copy (prepared 28 December 2026)`.
 - The Colorado Sun URL (`https://coloradosun.com/2022/04/01/rainbow-gathering-colorad-grand-county-arapaho/`) is verified NOT a typo — `colorad-` is The Colorado Sun's live published URL slug.

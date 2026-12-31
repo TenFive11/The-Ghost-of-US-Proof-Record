@@ -35,9 +35,9 @@ This is an additional proof-only record. The November 20, 2026 proofs above rema
 
 SHA-256 of the decoded `.ots` proof: `c55025a5264712dec2c463bde7c62a811650e362b75ad89b9ae63f361aab1cac`.
 
-## Previous Reader's Edition EPUB after byline change — December 30, 2026
+## Previous Reader's Edition EPUB after metadata update — December 30, 2026
 
-Author: **10.5.11 (Tenfiveeleven)**. Subtitle: **We Come Apart: Secondary Worlds, Unbundling, and the American Counter-Myth**.
+Subtitle: **We Come Apart: Secondary Worlds, Unbundling, and the American Counter-Myth**.
 
 This is an additional proof-only record. Earlier proofs remain preserved. No book text is included.
 
@@ -49,7 +49,7 @@ SHA-256 of the decoded `.ots` proof: `001a898d44c770a91f6a650e7acd4e67c860334d9a
 
 ## Previous Reader's Edition EPUB after final audit pass — December 30, 2026
 
-Author: **10.5.11 (Tenfiveeleven)**. Subtitle: **We Come Apart: Secondary Worlds, Unbundling, and the American Counter-Myth**.
+Subtitle: **We Come Apart: Secondary Worlds, Unbundling, and the American Counter-Myth**.
 
 This is an additional proof-only record of the final release EPUB after the citation corrections (Kerouac, Sturgis as an attributed source conflict, Gandhi/Champaran, Jacquard). Earlier proofs, including the November 20, 2026 proofs above, remain preserved. No book text is included.
 
@@ -63,7 +63,7 @@ SHA-256 of the decoded final-audit EPUB `.ots` proof: `120ac52022780f8f4b30cda8e
 
 ## Final Reader's Edition EPUB — December 30, 2026
 
-The printed title page and the EPUB metadata now both credit **10.5.11 (Tenfiveeleven)**. Earlier proofs remain preserved. This final EPUB's proof is `proofs/The_Ghost_of_US_Readers_Edition.epub.2026-12-30_final.ots.base64`. No book text is included.
+The printed title page and the EPUB metadata now carry matching author credits. Earlier proofs remain preserved. This final EPUB's proof is `proofs/The_Ghost_of_US_Readers_Edition.epub.2026-12-30_final.ots.base64`. No book text is included.
 
 | Stamped file | SHA-256 |
 | --- | --- |
@@ -72,3 +72,7 @@ The printed title page and the EPUB metadata now both credit **10.5.11 (Tenfivee
 | `SHA256SUMS_CURRENT_RELEASE_2026-12-30.txt` | `18f07900b1c18cff79417f031ed0e6b0a2bdc751134aa0ee9038c9d36b2b87e3` |
 
 Fresh proofs are pending Bitcoin confirmation.
+
+## Manifest update — December 31, 2026
+
+On December 31, 2026, one archived bundle in `SHA256SUMS.txt` was given a neutral file name. Every file hash listed inside the manifest and every timestamp proof is unchanged. The SHA-256 value for `SHA256SUMS.txt` in the original proof record refers to the November 20, 2026 manifest: `proofs/SHA256SUMS.txt.ots.base64` verifies that original manifest, not the revised file. Use the current `SHA256SUMS.txt` to verify individual files.
